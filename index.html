@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chatbot</title>
+    <link rel="stylesheet" href="scss/styles.css" />
+  </head>
+  <body>
+
+    <main class="chat-wrapper" role="main">
+
+      <header class="chat-header" role="banner">
+        <div class="chat-header__avatar" aria-hidden="true">B</div>
+        <div class="chat-header__info">
+          <span class="chat-header__name">Bot</span>
+          <span class="chat-header__status" aria-live="polite">En línea</span>
+        </div>
+      </header>
+
+      <section
+        class="chat-messages"
+        id="chatMessages"
+        role="log"
+        aria-live="polite"
+        aria-label="Mensajes del chat"
+        aria-relevant="additions"
+      >
+        <div class="message message--bot">
+          <p>¡Hola! Soy tu asistente. Puedes preguntarme cosas como:<br>
+            <em>hola, adiós, cómo estás, qué puedes hacer</em>
+          </p>
+        </div>
+      </section>
+
+      <footer class="chat-input" role="contentinfo">
+        <input
+          type="text"
+          id="userInput"
+          class="chat-input__field"
+          placeholder="Escribe un mensaje..."
+          autocomplete="off"
+          aria-label="Escribe tu mensaje"
+          aria-required="true"
+        />
+        <button
+          id="sendBtn"
+          class="chat-input__btn"
+          aria-label="Enviar mensaje"
+        >Enviar</button>
+      </footer>
+
+    </main>
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
